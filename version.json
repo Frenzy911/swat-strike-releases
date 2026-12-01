@@ -1,5 +1,5 @@
 {
-  "version": "1.23.1",
+  "version": "1.23.2",
   "url": "https://github.com/Frenzy911/swat-strike-releases/releases/latest",
-  "notes": "Gun spawn pads with a hologram of the next gun, a friends room with chat, a new Inventory, gamepad menus, smarter bots and new Halloween skins."
+  "notes": "Gun spawn pads now give primary guns only, so a pad pistol no longer takes your primary slot."
 }
