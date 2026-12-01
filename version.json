@@ -1,5 +1,5 @@
 {
-  "version": "1.23.3",
+  "version": "1.23.4",
   "url": "https://github.com/Frenzy911/swat-strike-releases/releases/latest",
-  "notes": "Online play is much more reliable for phones and PCs together: phones host and join reliably, rooms use the nearest server, and a dropped player can rejoin with the same code."
+  "notes": "Online matches feel quicker: other players are drawn about twice as close to where they really are, and a dropped player can rejoin without restarting the game."
 }
