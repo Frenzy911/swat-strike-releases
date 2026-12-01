@@ -1,5 +1,5 @@
 {
-  "version": "1.23.2",
+  "version": "1.23.3",
   "url": "https://github.com/Frenzy911/swat-strike-releases/releases/latest",
-  "notes": "Gun spawn pads now give primary guns only, so a pad pistol no longer takes your primary slot."
+  "notes": "Online play is much more reliable for phones and PCs together: phones host and join reliably, rooms use the nearest server, and a dropped player can rejoin with the same code."
 }
