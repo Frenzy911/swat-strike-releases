@@ -1,5 +1,5 @@
 {
-  "version": "1.23.4",
+  "version": "1.23.8",
   "url": "https://github.com/Frenzy911/swat-strike-releases/releases/latest",
-  "notes": "Online matches feel quicker: other players are drawn about twice as close to where they really are, and a dropped player can rejoin without restarting the game."
+  "notes": "Online play holds up better: if your connection drops mid-match, the game rejoins the room by itself, and other players are drawn sooner and freeze less on a weak connection."
 }
