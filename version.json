@@ -1,5 +1,5 @@
 {
-  "version": "1.23.8",
+  "version": "1.25.1",
   "url": "https://github.com/Frenzy911/swat-strike-releases/releases/latest",
-  "notes": "Online play holds up better: if your connection drops mid-match, the game rejoins the room by itself, and other players are drawn sooner and freeze less on a weak connection."
+  "notes": "Six new maps, five new Legendary gun skins (including the RPG-7's first), a clearer HUD and a smoother scoreboard."
 }
