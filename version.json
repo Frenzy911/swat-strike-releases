@@ -1,5 +1,5 @@
 {
-  "version": "1.30.1",
+  "version": "1.30.2",
   "url": "https://github.com/Frenzy911/swat-strike-releases/releases/latest",
-  "notes": "Cleaner model skins: 23 painted skins, including Volcanic Reaper, Solar Relic and Guardian Maul, lose the dark halo and rough edges around the gun."
+  "notes": "Spawns face the other team, the sun rays are gone from every map, grenades hit harder and reach farther, and the RPG-7's rocket flies faster and throws much harder."
 }
