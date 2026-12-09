@@ -1,5 +1,5 @@
 {
-  "version": "1.30.2",
+  "version": "1.31.0",
   "url": "https://github.com/Frenzy911/swat-strike-releases/releases/latest",
-  "notes": "Spawns face the other team, the sun rays are gone from every map, grenades hit harder and reach farther, and the RPG-7's rocket flies faster and throws much harder."
+  "notes": "Bots now have a skill level: the host picks Easy, Normal or Hard in Match settings. Normal plays as before; the zombie modes and the campaign stay on Normal."
 }
