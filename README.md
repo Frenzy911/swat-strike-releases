@@ -27,7 +27,7 @@ Keys: A / D move, W or Space jump, S drop down, J / K fire, R reload, Q swap, G 
 **Online (anywhere, phones and PCs mixed):** Multiplayer → **Online**.
 - One player taps **Host online**. The room shows a **code**; tap **Invite** to send it.
 - Everyone else taps **Join**, then picks the room from the list or types the code.
-- **Hosts: keep the game on screen.** A phone pauses the game while you are in another app, and after about a minute away the room closes. Open the room, send the code, and come straight back. If the room did close, the game tells you: open a new one and send the new code.
+- **If the host leaves,** another player in the room becomes the host and the match carries on after a short countdown, with the same map, scores and time left. The old host can rejoin with the code as a player. If the host only switches to another app for a moment (a call), the room waits up to about two minutes for them before handing over. (A Wi-Fi or hotspot match still ends when its host leaves.)
 
 **Same Wi-Fi or a phone's hotspot (no internet needed):** Multiplayer → **Host** on one device, **Join** on the others (the match shows up by itself, or type the address shown on the host's screen).
 
@@ -37,7 +37,7 @@ Keys: A / D move, W or Space jump, S drop down, J / K fire, R reload, Q swap, G 
 
 Rooms take up to 10 players (5 v 5); empty places can be filled with bots.
 
-**If something goes wrong:** check that everyone has the same version (the version is in the bottom-left corner of the main menu), and that the host's game is still open. "Could not reach the room" usually means the host's room closed: ask them for the new code. If a Wi-Fi match can't be found or joined, play an **Online** room instead: some home setups (a PC plugged into a second router, guest Wi-Fi) keep devices from reaching each other.
+**If something goes wrong:** check that everyone has the same version (the version is in the bottom-left corner of the main menu), and that the host's game is still open. "Could not reach the room" usually means the room has closed, because everyone left it: host a new one, or ask for the new code. If a Wi-Fi match can't be found or joined, play an **Online** room instead: some home setups (a PC plugged into a second router, guest Wi-Fi) keep devices from reaching each other.
 
 ---
 
