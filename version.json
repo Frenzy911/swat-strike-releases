@@ -1,5 +1,5 @@
 {
-  "version": "1.31.0",
+  "version": "2.0.0",
   "url": "https://github.com/Frenzy911/swat-strike-releases/releases/latest",
-  "notes": "Bots now have a skill level: the host picks Easy, Normal or Hard in Match settings. Normal plays as before; the zombie modes and the campaign stay on Normal."
+  "notes": "Version 2: Quick Match, matches that carry on when the host leaves, fairer online fights and chat safety; seven new maps with moving platforms, vents and catapults; killmarks for skin sets and Legendary skins; a killing-spree aura; the Shrink power-up; fighter voices and four new announcers. Everyone in a match needs 2.0.0."
 }
