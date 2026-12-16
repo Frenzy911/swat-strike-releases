@@ -1,5 +1,5 @@
 {
-  "version": "2.5.0",
+  "version": "2.5.1",
   "url": "https://github.com/Frenzy911/swat-strike-releases/releases/latest",
-  "notes": "Two Heroes in Zombie Hero, switch bags while you're knocked out, smarter bots that play fair, the maps back to their earlier size, a Loadout made for phones, steadier online and LAN play, and three cleaner skins. Everyone in a match needs 2.5.0."
+  "notes": "Lighter on memory: skin kill-banner medals load only when needed, and the Windows version is faster to start and uses about half the graphics memory. Everyone in a match needs 2.5.1."
 }
